@@ -2,6 +2,8 @@
 
 ![HawkerLens SG banner](docs/banner.png)
 
+Live: https://mohammadharrisbin.github.io/hawkerlens-sg/
+
 Snap your hawker lunch and know your lunch. Hawker-food nutrition with Singlish soul.
 
 Built for **Build With AI: Basics** on Devpost, using the Learn Skill Pack flow: scope, PRD, spec, build. Planning docs are in `devpost/`.
